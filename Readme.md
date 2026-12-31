@@ -33,21 +33,18 @@ python -m app.scripts.create_admin --email admin@mboacare.com --password 'YourSe
 
 API docs: http://localhost:8000/docs
 
-### Admin
 
-```bash
-cd admin
-npm install
-cp .env.example .env
-npm run dev
-```
 
-Admin UI: http://localhost:5173
+## Contributing
 
-## Deploy
+Beginners are welcome.
 
-- **API**: Railway service from `backend/` with MongoDB plugin + env vars (see `backend/.env.example`). R2 stays on Cloudflare.
-- **Admin**: Build with `npm run build` and host `admin/dist` statically (Railway, Cloudflare Pages, etc.).
+1. Fork the repo and create a branch (`git checkout -b fix/short-name`).
+2. Run the API and admin locally with the Quick start steps above.
+3. Keep each pull request small and say what you changed and how you tested it.
+4. Open an issue first if you are not sure where to start.
+
+
 
 ## License
 
